@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ReMatter Energy | Green Hydrogen</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #cafbb8;
+  background-attachment: fixed;
+  color: #2e8857;
+}
+
+.hero-section {
+  height: 100vh;
+  color: #cafbb8;
+  background-image: url("https://raw.githubusercontent.com/anay-bits/ReMatter-Energy/main/photos/greenHydrogen.png");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.overlayH {
+  background: rgba(0,0,0,0.65);
+  height: 100%;
+}
+
+.overlayB {
+  background: rgba(0,0,0,0.05);
+  height: 100%;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 60px;
+}
+
+nav ul {
+  color: #cafbb8;
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: #cafbb8;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero-content {
+  text-align: center;
+  margin-top: 15%;
+  padding: 20px;
+}
+
+.hero-content h2 {
+  font-size: 3rem;
+}
+
+.hero-content button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: #3b8d60;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  color: #d1fae5;
+}
+
+section {
+  padding: 60px;
+}
+
+#process .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.box {
+  background-color: #3b8d60;
+  padding: 20px;
+  border-radius: 14px;
+
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  text-align: center;
+  color: #d1fae5;
+}
+
+.box:hover {
+  transform: translateY(-10px);
+  box-shadow: 
+      0 16px 30px rgba(0, 0, 0, 0.6),
+      inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  color: #d1fae5;
+}
+
+footer {
+  background: #061311;
+  text-align: center;
+  padding: 20px;
+  color: #0e2c27;
+}
+</style>
+</head>
+
+<body>
+
+<header class="hero-section">
+  <div class="overlayH">
+    <nav>
+      <h1>ReMatter Energy</h1>
+      <ul>
+        <li><a href="#problem">Problem</a></li>
+        <li><a href="#initiative">Initiative</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#info">Contact Us</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero-content">
+      <h2>Turning Organic Waste into Green Hydrogen</h2>                                                                                                                                                                                        
+      <button id="scrollBtn">Explore Our Technology</button>
+    </div>
+  </div>
+</header>
+
+<div class="overlayB">
+
+<section id="problem" style="text-align: center; display: flex; gap: 40px; ">
+  <div>
+  <h2 style="font-size: 40px;">The Underlying Problem</h2>
+  <p style="line-height: 1.45; font-size: 25px;">
+    Rapid urbanization in developing cities has exponentially increased municipal solid waste generation. Whilst the current waste management systems remain predominantly landfill centric and disposal focused. This approach leads to land scarcity, environmental pollution, and the systematic loss of recoverable material and energy value embedded in urban waste. A large fraction of urban waste contains recoverable energy and material value, yet remains underutilized. There exists a critical need for a decentralized, scalable waste to resource solutions that can reduce landfill dependency while enabling sustainable urban development.
+  </p>
+  </div>
+  <div>
+  <img src="https://raw.githubusercontent.com/anay-bits/ReMatter-Energy/main/photos/prob.jpeg" style="border-radius: 14px;" width="650px" height="540px">
+  </div>
+</section>
+
+<p style="font-style: italic; text-align: center; font-size: 33px; font-family: 'Arial Narrow', Arial, sans-serif; font-weight: 100;">"A circular pathway that converts organic waste into affordable, low-carbon hydrogen."</p>
+
+<section id="initiative" style="text-align: center; display: flex; gap: 40px; ">
+  <div>
+  <img src="https://raw.githubusercontent.com/anay-bits/ReMatter-Energy/main/photos/soln.jpeg" style="border-radius: 14px;" width="650px" height="500px">
+  </div>
+  <div>
+  <h2 style="font-size: 40px;">How ReMatter Solves This</h2>
+  <p style="line-height: 1.45; font-size: 25px;">
+ReMatter Energy addresses two critical challenges at once unmanaged organic waste and the high cost of green hydrogen.
+
+Our initiative uses segregated organic waste as a resource, converting it into biogas through anaerobic digestion and further upgrading it into low-carbon hydrogen.
+
+By leveraging waste streams instead of electricity-intensive electrolysis, we enable a more affordable, scalable, and circular hydrogen production model, designed for urban and industrial deployment.
+  </p>
+  </div>
+</section>
+
+<section id="process">
+  <h2 style="font-size: 45px; text-align: center; ">Our Business Model</h2>
+  <div class="grid" style="line-height: 1.4; font-size: 24px;">
+    <div class="box">
+      <h3>Waste Collection</h3>
+      <p>Sourcing segregated organic waste from municipalities, agrimarkets, food processors, and large campuses; diverting waste from landfills while securing a consistent, low-cost feedstock.</p>
+    </div>
+    <div class="box">
+      <h3>Anaerobic Digestion</h3>
+      <p>The collected organic waste is processed in controlled anaerobic digesters to produce methane-rich biogas. The remaining digestate is reused as organic fertilizer, supporting a circular economy.</p>
+    </div>
+    <div class="box">
+      <h3>Biogas Reforming</h3>
+      <p>Biogas is purified and upgraded before being converted into low-carbon hydrogen through reforming. This pathway avoids dependence on large scale renewable electricity, enabling more affordable hydrogen production.</p>
+    </div>
+    <div class="box">
+      <h3>Hydrogen Deployment</h3>
+      <p>The produced green hydrogen is supplied to industrial users, pilot mobility projects, and decentralized energy systems, generating revenue through hydrogen sales, waste processing fees, and carbon credits.</p>
+    </div>
+  </div>
+</section>
+
+<footer id="info">
+  <p>© 2026 ReMatter Energy. All rights reserved.</p>
+</footer>
+
+<script>
+document.getElementById("scrollBtn").addEventListener("click", function () {
+  document.getElementById("about").scrollIntoView({ behavior: "smooth" });
+});
+
+document.getElementById("contactForm").addEventListener("submit", function (e) {
+  e.preventDefault();
+  const name = document.getElementById("name").value;
+  const status = document.getElementById("status");
+
+  status.textContent = "Thank you, " + name + ". Your message has been successfully sent.";
+  status.style.color = "#7CFFB2";
+
+  this.reset();
+});
+</script>
+</div>
+</body>
+</html>
